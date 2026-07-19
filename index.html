@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreshBite — Fresh Food Delivered Fast</title>
+<meta name="description" content="FreshBite is an online food ordering site — browse the menu, build your cart, and check out in minutes.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍔</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand">Fresh<span>Bite</span></a>
+
+    <nav id="nav-links" class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="wishlist.html">Wishlist</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+
+    <div class="nav-icons">
+      <a href="wishlist.html" class="icon-link" aria-label="Wishlist">
+        &#9825;
+        <span id="wishlist-count" class="count-badge" style="display:none">0</span>
+      </a>
+      <a href="cart.html" class="icon-link" aria-label="Cart">
+        &#128722;
+        <span id="cart-count" class="count-badge" style="display:none">0</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-copy">
+      <span class="hero-eyebrow">Order online &middot; No app required</span>
+      <h1>Fresh food, <em>fast</em> at your door.</h1>
+      <p>Handpicked burgers, wood-fired pizza, salads and more — browse the menu, build your cart, and check out in under two minutes.</p>
+      <div class="hero-actions">
+        <a href="menu.html" class="btn btn-primary">Browse the menu</a>
+        <a href="#offers" class="btn btn-outline" style="border-color:#FFF9F2;color:#FFF9F2">View today's offers</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>16+</strong><span>Menu items</span></div>
+        <div><strong>25–30</strong><span>Min delivery</span></div>
+        <div><strong>4.6★</strong><span>Average rating</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&h=680&fit=crop" alt="Assortment of fresh burgers and sides ready to serve">
+      <div class="hero-tag">Today's pick: Smoky BBQ Beef Burger</div>
+    </div>
+  </div>
+</section>
+<svg class="zigzag-divider" viewBox="0 0 100 4" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <polygon points="0,0 100,0 100,4 0,4" fill="#FFF9F2"/>
+  <polygon fill="#1B4332" points="0,0 2,4 4,0 6,4 8,0 10,4 12,0 14,4 16,0 18,4 20,0 22,4 24,0 26,4 28,0 30,4 32,0 34,4 36,0 38,4 40,0 42,4 44,0 46,4 48,0 50,4 52,0 54,4 56,0 58,4 60,0 62,4 64,0 66,4 68,0 70,4 72,0 74,4 76,0 78,4 80,0 82,4 84,0 86,4 88,0 90,4 92,0 94,4 96,0 98,4 100,0 100,0 0,0"/>
+</svg>
+
+<!-- ============ CATEGORIES ============ -->
+<section class="section-tight">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Browse by craving</span>
+        <h2>Food categories</h2>
+      </div>
+    </div>
+    <div id="home-category-strip" class="category-strip">
+      <!-- filled by main.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED PRODUCTS ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Crowd favorites</span>
+        <h2>Bestsellers this week</h2>
+        <p>The dishes our customers reorder the most.</p>
+      </div>
+      <a href="menu.html" class="btn btn-outline">See full menu</a>
+    </div>
+    <div id="featured-grid" class="product-grid">
+      <!-- filled by main.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ OFFERS ============ -->
+<section class="section-tight" id="offers">
+  <div class="container">
+    <div class="offers-banner">
+      <div>
+        <h3>Save on your first order</h3>
+        <p>Apply a coupon code at checkout — stackable with nothing, but very stackable with hunger.</p>
+      </div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <span class="coupon-chip">FRESH10 — 10% off</span>
+        <span class="coupon-chip">WELCOME50 — ₹50 off</span>
+        <span class="coupon-chip">FREESHIP — free delivery</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Real feedback</span>
+        <h2>What customers are saying</h2>
+      </div>
+    </div>
+    <div id="review-grid" class="review-grid">
+      <!-- filled by main.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand">Fresh<span>Bite</span></div>
+        <p>Fresh, fast food ordering — built as a learning project with plain HTML, CSS and JavaScript.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="wishlist.html">Wishlist</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="checkout.html">Checkout</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="menu.html">Track an order</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact us</h4>
+        <ul>
+          <li>&#128222; +91 98765 43210</li>
+          <li>&#9993; hello@freshbite.example</li>
+          <li>&#128205; 12 Market Street, Rishikesh, UK 249201</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FreshBite. All rights reserved.</span>
+      <span>Built for a web development internship project.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
